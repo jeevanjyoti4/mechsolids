@@ -1,8 +1,8 @@
 [← All chapters](../README.md)
 
-# 0. Recap of Basic Engineering Mechanics
+# 0. Introduction & Recap of Basic Engineering Mechanics
 
-Python notebooks for the chapter *Recap of Basic Engineering Mechanics* of the lecture notes of **Mechanics of Solids (ME21203)**, IIT Kharagpur.
+Python notebooks for the chapter *Introduction & Recap of Basic Engineering Mechanics* of the lecture notes of **Mechanics of Solids (ME21203)**, IIT Kharagpur.
 Each notebook can be read here on GitHub, or run in Google Colab with the button at its top (nothing to install).
 
 ## The examples of the notes
