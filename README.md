@@ -16,10 +16,15 @@ The course home page for 2027 is at:
 Each chapter folder has a notebook for every worked example of the lecture notes: the problem with its figure, and the solution in Python.
 Every notebook opens in Google Colab with one click (nothing to install).
 
+* [0\. Recap of Basic Engineering Mechanics](./recap)
 * [1\. Torsion](./torsion)
 * [2A\. Shear Force and Bending Moment Diagrams](./sfd-bmd)
 * [2B\. Bending of Beams: Flexure](./flexure)
+* [3\. Transverse Shear in Beams](./shear)
+* [4\. Deflection of Beams](./deflection)
 * [5\. Buckling of Columns](./buckling)
+* [7\. Combined Loading](./combined)
+* [9\. Energy Methods](./energy)
 
 ## Older notebooks, by 2026 tutorial sheet
 
