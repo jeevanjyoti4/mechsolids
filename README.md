@@ -17,6 +17,8 @@ Each chapter folder has a notebook for every worked example of the lecture notes
 Every notebook opens in Google Colab with one click (nothing to install).
 
 * [1\. Torsion](./torsion)
+* [2A\. Shear Force and Bending Moment Diagrams](./sfd-bmd)
+* [2B\. Bending of Beams: Flexure](./flexure)
 * [5\. Buckling of Columns](./buckling)
 
 ## Older notebooks, by 2026 tutorial sheet
