@@ -1,4 +1,6 @@
-# Buckling of Columns
+[← All chapters](../README.md)
+
+# 5. Buckling of Columns
 
 Python notebooks for the chapter *Buckling of Columns* of the lecture notes of **Mechanics of Solids (ME21203)**, IIT Kharagpur.
 Each notebook can be read here on GitHub, or run in Google Colab with the button at its top (nothing to install).
@@ -29,3 +31,7 @@ Where the notes give only an outline, write out the full solution yourself first
 |---|---|
 | [Explore_1_stability](Explore_1_stability.ipynb) | Stable, neutral and unstable equilibrium as an energy landscape (rigid bar on a spring); what happens beyond the critical load; why a real, imperfect bar deflects before it |
 | [Explore_2_slender_or_not](Explore_2_slender_or_not.ipynb) | Critical stress against slenderness, with the yield stress as a cut-off, and the steel members of the examples on the plot |
+
+## Other files
+
+`figures/` holds the figures of the problems as images. The notebooks already contain them, so you need these only to use a figure elsewhere.

@@ -8,8 +8,19 @@ Solids"__ in the Mechanical Engineering Department of IIT Kharagpur. This
 subject is a mandatory one for the second year undergraduate students of
 Mechanical Engineering. 
 
-The latest version of the course home page is maintained at:
-[https://facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2026/](https://facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2026/)
+The course home page for 2027 is at:
+[https://facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2027/](https://facweb.iitkgp.ac.in/~jeevanjyoti/teaching/mechsolids/2027/)
+
+## Notebooks by chapter
+
+Each chapter folder has a notebook for every worked example of the lecture notes: the problem with its figure, the solution in Python,
+and a cell where you can type your own answer first and check it. Every notebook opens in Google Colab with one click (nothing to install).
+
+* [5\. Buckling of Columns](./buckling)
+
+## Older notebooks, by 2026 tutorial sheet
+
+The 2026 lecture videos refer to these question numbers.
 
 * Tutorial Sheet 1:
     - [Q7](https://github.com/jeevanjyoti4/mechsolids/blob/master/TS1/TS1-Q7.ipynb)
@@ -70,5 +81,7 @@ The latest version of the course home page is maintained at:
 * [Tutorial Sheet 7: Q13: Polar Strain-Displacement](https://github.com/jeevanjyoti4/mechsolids/blob/master/TS7-Q13_polar_strain-displ.ipynb)
 
 * [Stress equilibrium equations in cylindrical coordinates](https://nbviewer.jupyter.org/github/jeevanjyoti4/mechsolids/blob/master/stress_eqb_cyl.ipynb)
+
+## Previous years' question papers
 
 [Previous Years' Question Papers with Solutions](./PYQs_Solns)
