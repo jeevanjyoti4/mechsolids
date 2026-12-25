@@ -23,10 +23,11 @@ Every notebook opens in Google Colab with one click (nothing to install).
 * [3\. Transverse Shear in Beams](./shear)
 * [4\. Deflection of Beams](./deflection)
 * [5\. Buckling of Columns](./buckling)
-* [6A\. Stress](./stress)
-* [7\. Combined Loading](./combined)
-* [8\. Axisymmetric Problems](./axisymmetric)
-* [9\. Energy Methods](./energy)
+* [6\. Stress](./stress)
+* [7\. Strain](./strain)
+* [8\. Combined Loading](./combined)
+* [9\. Axisymmetric Problems](./axisymmetric)
+* [10\. Energy Methods](./energy)
 
 ## Older notebooks, by 2026 tutorial sheet
 

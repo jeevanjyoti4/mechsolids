@@ -1,6 +1,6 @@
 [← All chapters](../README.md)
 
-# 6A. Stress
+# 6. Stress
 
 Python notebooks for the chapter *Stress* of the lecture notes of **Mechanics of Solids (ME21203)**, IIT Kharagpur.
 Each notebook can be read here on GitHub, or run in Google Colab with the button at its top (nothing to install).

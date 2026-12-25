@@ -1,6 +1,6 @@
 [← All chapters](../README.md)
 
-# 7. Combined Loading
+# 8. Combined Loading
 
 Python notebooks for the chapter *Combined Loading* of the lecture notes of **Mechanics of Solids (ME21203)**, IIT Kharagpur.
 Each notebook can be read here on GitHub, or run in Google Colab with the button at its top (nothing to install).

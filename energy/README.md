@@ -1,6 +1,6 @@
 [← All chapters](../README.md)
 
-# 9. Energy Methods
+# 10. Energy Methods
 
 Python notebooks for the chapter *Energy Methods* of the lecture notes of **Mechanics of Solids (ME21203)**, IIT Kharagpur.
 Each notebook can be read here on GitHub, or run in Google Colab with the button at its top (nothing to install).
