@@ -13,9 +13,10 @@ The course home page for 2027 is at:
 
 ## Notebooks by chapter
 
-Each chapter folder has a notebook for every worked example of the lecture notes: the problem with its figure, the solution in Python,
-and a cell where you can type your own answer first and check it. Every notebook opens in Google Colab with one click (nothing to install).
+Each chapter folder has a notebook for every worked example of the lecture notes: the problem with its figure, and the solution in Python.
+Every notebook opens in Google Colab with one click (nothing to install).
 
+* [1\. Torsion](./torsion)
 * [5\. Buckling of Columns](./buckling)
 
 ## Older notebooks, by 2026 tutorial sheet

@@ -8,7 +8,7 @@ The sliders work only when the notebook runs (in Colab or in Jupyter), not on th
 
 ## The examples of the notes
 
-Each notebook has the problem, its figure, the working, and a cell where you can type your own answer first and check it.
+Each notebook has the problem, its figure, and the working.
 
 | Notebook | Example | In the notes |
 |---|---|---|
