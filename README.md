@@ -24,6 +24,7 @@ Every notebook opens in Google Colab with one click (nothing to install).
 * [4\. Deflection of Beams](./deflection)
 * [5\. Buckling of Columns](./buckling)
 * [7\. Combined Loading](./combined)
+* [8\. Axisymmetric Problems](./axisymmetric)
 * [9\. Energy Methods](./energy)
 
 ## Older notebooks, by 2026 tutorial sheet
